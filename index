@@ -1,0 +1,19 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mateusz Wątor/title>
+</head>
+<body>
+  <!-- Header section -->
+  <header>
+    <h1>Mateusz Wątor</h1>
+    <p>ICT &amp; Network Engineering</p>
+    <hr />
+  </header>
+<footer>
+    <hr />
+    <p>Links: <a href="https://github.com/mateuszwator">GitHub</a></p>
+  </footer>
+</body>
+</html>
